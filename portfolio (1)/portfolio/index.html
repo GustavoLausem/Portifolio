@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="escuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gustavo Lausem | Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio"><b>[GL]</b> Gustavo Lausem</a>
+    <button id="btn-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a><a href="#formacao">Formação</a><a href="#contato">Contato</a>
+    </nav>
+    <button id="btn-tema">Tema escuro</button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div>
+        <h1><span>Gustavo Henrique</span> Lausem da Silva</h1>
+        <p class="frase">Eu testo, anoto, corrijo e melhoro.</p>
+        <p>Estudante de ADS em busca de estágio em análise de sistemas e qualidade de software.</p>
+        <a class="botao" href="#projetos">Ver projetos</a>
+        <a class="botao claro" href="#curriculo">Ver currículo</a>
+      </div>
+      <figure class="selecao arco"><img src="img/perfil.jpg" alt="Gustavo sorrindo, de óculos e camiseta branca"></figure>
+    </section>
+
+    <section id="sobre" class="duas">
+      <figure class="selecao"><img src="img/evento.jpg" alt="Gustavo de braços cruzados em um fundo azul" loading="lazy"></figure>
+      <div>
+      <h2>Sobre mim</h2>
+      <p class="destaque">Curiosidade por computadores desde pequeno, agora com um objetivo: trabalhar com TI.</p>
+        <p>Aprendi a diagnosticar problemas consertando máquinas de café e placas. Hoje trato dados que apoiam o planejamento de obras. Como estudante de ADS, quero levar esse olhar para os sistemas: entender como funcionam, testar, encontrar falhas e ajudar a melhorar. Também tenho interesse em suporte e dados.</p>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiência</h2>
+      <article><h3>Assistente Técnico, Energisa</h3><small>2026 até hoje</small>
+        <p>Programação de obras: extração de relatórios, informações de campo e tratamento de dados com Excel, PROCX e Power Query.</p></article>
+      <article><h3>Auxiliar Técnico de Máquinas, Café Cruzeiro do Sul</h3><small>1 ano</small>
+        <p>Conserto de máquinas de café e placas, atendimento técnico e diagnóstico de problemas.</p></article>
+      <article><h3>Repositor, Supermercado Pão Brasil</h3>
+        <p>Organização de mercadorias, controle de estoque e trabalho em equipe.</p></article>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="grade">
+        <article><h3>TechEdu</h3><small>Projeto em equipe, evento científico</small>
+          <p>Proposta de plataforma para ajudar pessoas a entender e administrar o próprio dinheiro. Participei da montagem e estruturação do site. Projeto pausado.</p></article>
+        <article><h3>Este portfólio</h3><small>HTML, CSS e JavaScript</small>
+          <p>Site responsivo com tema claro e escuro, construído com apoio de IA enquanto aprendo cada parte.</p></article>
+      </div>
+    <h3 class="sub">Erros que encontrei nos meus projetos</h3>
+      <p>Teste você: clique para resolver cada um. <strong id="placar" aria-live="polite"></strong></p>
+      <ul class="bugs">
+        <li>Imagens quebradas <span>Corrigido</span></li>
+        <li>Botões que não respondiam direito <span>Corrigido</span></li>
+        <li>Login sem verificação dos campos <span>Melhorado</span></li>
+      </ul>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grade">
+        <article><h3>Desenvolvimento</h3><p>HTML e CSS (básico a intermediário), JavaScript e C (básico), algoritmos e estruturas de dados (básico).</p></article>
+        <article><h3>Dados e testes</h3><p>Excel, PROCX, tabelas dinâmicas, Power Query, automações e testes manuais nos meus projetos.</p></article>
+        <article><h3>No trabalho em equipe</h3><p>Comunicação, organização, atenção a detalhes e resolução de problemas.</p></article>
+      </div>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <article><h3>Análise e Desenvolvimento de Sistemas</h3><small>Instituição Toledo, Presidente Prudente</small>
+        <p>Ingressando no 3º semestre. Conclusão prevista para agosto de 2028.</p></article>
+    </section>
+
+    <section id="curriculo">
+      <h2>Currículo</h2>
+      <p><a class="botao" href="curriculo.pdf" target="_blank">Abrir PDF</a> <a class="botao claro" href="curriculo.pdf" download>Baixar PDF</a></p>
+    </section>
+
+    <section id="contato">
+      <h2>Vamos conversar?</h2>
+      <p>Estou em busca de estágio em TI. Fale comigo por onde preferir.</p>
+      <div class="contatos">
+        <a href="mailto:gustavolausem1@gmail.com"><b>E-mail</b>gustavolausem1@gmail.com</a>
+        <a href="https://www.linkedin.com/in/gustavo-silva-839a713a9/" target="_blank" rel="noopener"><b>LinkedIn</b>Perfil profissional</a>
+        <a href="https://github.com/GustavoLausem" target="_blank" rel="noopener"><b>GitHub</b>GustavoLausem</a>
+      </div>
+    </section>
+  </main>
+  <footer>Gustavo Lausem, Presidente Prudente, SP</footer>
+  <script src="script.js"></script>
+</body>
+</html>
